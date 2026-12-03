@@ -3,6 +3,7 @@
 Hi, ich bin **!moonprincess**! ✨  
 Ich arbeite an meinem Projekt **Lunora Online** und bin CEO bei **Lunora** sowie Volunteer bei **Satsuya**.
 Ich lerne gerade **Python, Java, Html, javascript** und **CSS** um selbst an Projekten arbeiten zu koennen.
+Zurzeit bin ich noch Vibe Coder aber in Zukunft stelle ich mir vor die Programmier sprachen zu lernen und dann Selbst zu coden. :)
 
 ---
 ## 📊 My Developer Skills
